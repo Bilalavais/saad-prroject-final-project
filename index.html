@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div  class="container">
+         <!-- Book Title -->
+    <!-- Author -->
+    <!-- Category -->
+    <!-- Book ID -->
+    <!-- Year -->
+    <!-- Status -->
+   
+<h1> LIBRARY MANAGEMENT SYSTEM</h1>
+<!--bOOK FORM-->
+<div class="form-container">
+
+<div class="input-group">
+ <label for="title">Book Title</label>
+<input type="text" id="title" placeholder="Enter Book Title">
+</div>
+<div class="input-group">
+    <label for="bookId">ISBN / BOOK ID</label>
+    <input type="text" id="bookId" placeholder="Enter ISBN or BOOK ID">
+    </div>
+
+    <div class="input-group">
+    <label for="publicationYear">publication Year</label>
+<input type="number" id="publicationYear">
+    </div>
+
+    <div class="input-group">
+    <label for="author">Author</label>
+    <input type="text" id="author" placeholder="Enter Author Name">
+</div>
+
+<div class="input-group">
+    <label for="category">Category</label>
+<input type="text" id="category" placeholder="Enter Category">
+</div>
+
+    <div class="input-group">
+        <label for="status">Availability Status</label>
+        <select id="status">
+            <option value="">Select Status</option>
+            <option value="Available">Available</option>
+            <option value="Issued">Issued</option>
+        </select>
+    </div>
+    </div>
+
+    <div class="button-group">
+        <button id="addBookBtn" onclick="addBook()">Add Book</button>
+        <button id="updateBookBtn">Update Book</button>
+<button id="clearBtn" onclick="clearForm()">Clear</button>
+    </div>
+   
+</div>
+
+<!--Search-->
+<div class="search-section">
+    <input type="text"  id="searchBook" placeholder="Search book">
+</div>
+
+<!--Total Book-->
+<div class="book-count">
+<h3>Total Books:
+    <span id="totalBooks">0</span>
+</h3>
+</div>
+
+<!--Book Table-->
+<div class="table-container">
+
+    <table>
+        <thead>
+            <tr>
+                <th>Book Title</th>
+                <th>Author</th>
+                <th>Category</th>
+                <th>Book ID</th>
+                <th>Publication Year</th>
+                <th>Status</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+        <tbody id="bookTableBody">
+            <!-- JavaScript will add rws here-->
+        </tbody>
+    </table>
+</div>
+ </div>
+
+<script src="app.js"></script>
+
+
+    
+</body>
+</html>
